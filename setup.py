@@ -20,7 +20,7 @@ tests_requires = [
 
 
 install_requires = [
-    'future~=0.16',
+    'future~=1.0',
     'typing~=3.0',
     'requests~=2.20',
     'ConfigArgParse~=0.13.0',
