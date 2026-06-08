@@ -26,7 +26,7 @@ install_requires = [
     'ConfigArgParse~=0.13.0',
     'coloredlogs~=10.0',
     'flask~=1.0',
-    'flask_cors~=3.0',
+    'flask_cors~=6.0',
     'gevent~=1.2',
     'six~=1.11',
 ]
