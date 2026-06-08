@@ -27,7 +27,7 @@ install_requires = [
     'coloredlogs~=10.0',
     'flask~=1.0',
     'flask_cors~=3.0',
-    'gevent~=1.2',
+    'gevent~=23.9',
     'six~=1.11',
 ]
 
